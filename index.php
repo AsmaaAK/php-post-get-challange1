@@ -40,7 +40,7 @@
                 type="color" 
                 id="color" 
                 name="color" 
-                value="#ff0000" 
+                value="#160d0dff" 
                 required
                 class="h-10 w-16 cursor-pointer">
             <span id="color-value" class="text-sm text-gray-600">#ff0000</span>
